@@ -12,6 +12,9 @@
 | SNo. |   Name    | Institute |
 | :--: | :-------: | :-------: |
 |  1   | Saisree P |   NITK    |
+|  2  | Vismaya M Kumar |   NITK    |
+|  3  | Akshaya |   NITK    |
+|  4  | Anusha B Salian |   NITK    |
 
 ### Content Developers:
 
